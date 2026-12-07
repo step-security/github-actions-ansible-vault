@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "taichunmin/github-actions-ansible-vault",
+    "synced_tag": "v1.0.0",
+    "synced_commit": "3c99609a4fa5b55972fb0b8626f885f9642aedba",
+    "archived": false
+  }
+}
